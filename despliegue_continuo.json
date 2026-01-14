@@ -1,0 +1,31 @@
+{
+  "name": "mostrar_tarea",
+  "image": "317958298045.dkr.ecr.us-east-1.amazonaws.com/primera_prueba@sha256:e19142955140adfd60e560d7bfa3b65d8022fcaeb2b97bbda305b27f2d457d7e",
+  "cpu": 0,
+  "portMappings": [
+    {
+      "name": "mostrar_tarea-80-tcp",
+      "containerPort": 80,
+      "hostPort": 80,
+      "protocol": "tcp",
+      "appProtocol": "http"
+    }
+  ],
+  "essential": true,
+  "environment": [],
+  "environmentFiles": [],
+  "mountPoints": [],
+  "volumesFrom": [],
+  "ulimits": [],
+  "logConfiguration": {
+    "logDriver": "awslogs",
+    "options": {
+      "awslogs-group": "/ecs/tarea_ejercicio_despliegue_continuo",
+      "awslogs-create-group": "true",
+      "awslogs-region": "us-east-1",
+      "awslogs-stream-prefix": "ecs"
+    },
+    "secretOptions": []
+  },
+  "systemControls": []
+}
